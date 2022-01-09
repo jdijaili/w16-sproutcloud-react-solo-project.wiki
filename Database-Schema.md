@@ -13,6 +13,7 @@
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
 | title | varchar | not null |
+| description | varchar | not null |
 | songUrl | varchar | not null |
 | imgUrl | varchar | not null |
 | userId | int | not null |
