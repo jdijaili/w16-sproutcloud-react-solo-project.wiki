@@ -12,8 +12,8 @@
 | column name | data type | constraints|
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
-| title | varchar | not null |
-| description | varchar | not null |
+| title | varchar(100) | not null |
+| description | varchar(500) | not null |
 | songUrl | varchar | not null |
 | imgUrl | varchar | not null |
 | userId | int | not null |
