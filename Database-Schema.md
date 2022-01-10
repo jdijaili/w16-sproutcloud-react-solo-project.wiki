@@ -13,10 +13,18 @@
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
 | title | varchar(100) | not null |
-| description | varchar(500) | not null |
+| description | text | not null |
 | songUrl | varchar | not null |
 | imgUrl | varchar | not null |
 | userId | int | not null |
+* `userId` references `users` table
+
+## `playlists`
+| column name | data type | constraints |
+|-------------|-----------|------------|
+| id | integer | not null, primary key |
+| title | varchar(100) | not null |
+| userId | integer | not null |
 * `userId` references `users` table
 
 ## `genres`
@@ -25,15 +33,7 @@
 | id | integer | not null, primary key |
 | name | varchar | not null |
 
-## `playlists`
-| column name | data type | constraints |
-|-------------|-----------|------------|
-| id | integer | not null, primary key |
-| title | varchar | not null |
-| userId | integer | not null |
-* `userId` references `users` table
-
-## `playlistsSongsJoin`
+## `playlistSongJoin`
 | column name | data type | constraints |
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
@@ -42,7 +42,7 @@
 * `playlistId` references `playlists` table
 * `songId` references `songs` table
 
-## `genresSongsJoin`
+## `genreSongJoin`
 | column name | data type | constraints |
 |-------------|-----------|------------|
 | id | integer | not null, primary key |
